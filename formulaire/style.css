@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #1d1d1f;
+}
+
+.bloc {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.cadre {
+  width: 100%;
+  background: white;
+  padding: 32px 40px;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  text-align: center;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  color: #86868b;
+  font-size: 13px;
+  text-align: justify;
+}
+
+input {
+  font: inherit;
+  padding: 15px;
+  border: none;
+  border-radius: 20px;
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+}
+
+input:hover {
+  background-color: #e5e5ea;
+}
+
+input:focus-visible {
+  outline: 2px solid #fa2d48;
+}
+
+button,
+.bouton {
+  justify-self: center;
+  background-color: #fa2d48;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 35px;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+button:hover,
+.bouton:hover {
+  background-color: #dc2540;
+}
+
+#revenu {
+  font-size: 24px;
+}
+
+#Accueil {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #fa2d48;
+  color: white;
+  border-radius: 30px;
+  padding: 12px 35px;
+  font-size: 16px;
+  margin: 0;
+}

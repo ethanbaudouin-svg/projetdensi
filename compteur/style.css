@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  margin: auto;
+  padding: 20px;
+  background-color: #ffffff;
+  color: #1d1d1f;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  color: #86868b;
+  font-size: 13px;
+}
+
+input {
+  font: inherit;
+  padding: 15px;
+  border: none;
+  border-radius: 20px;
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+}
+
+input:hover {
+  background-color: #e5e5ea;
+}
+
+input:focus-visible {
+  outline: 2px solid #fa2d48;
+}
+
+button {
+  justify-self: center;
+  background-color: #fa2d48;
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 35px;
+  font-size: 16px;
+  margin: 10px 0 20px;
+}
+
+#revenu {
+  font-size: 24px;
+}
+
+#Accueil {
+  display: inline-block;
+  align-self: flex-start;
+  text-decoration: none;
+  background-color: #fa2d48;
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 35px;
+  font-size: 16px;
+  margin: 10px 0 20px;
+}

@@ -1,0 +1,145 @@
+  /* Toute la page */
+  body {
+    font-family: Arial, sans-serif;
+    max-width: none;
+    margin: auto;
+    padding: 20px;
+    background-color: #ffffff;
+    color: #1d1d1f;
+  }
+
+  /* La liste, sans les puces */
+  ol {
+    list-style: none;
+    padding: 0;
+  }
+
+  /* Une ligne = une chanson */
+  li {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    border-radius: 20px;
+    color: #1d1d1f;
+    background-color: #ffffff;
+    align-items: center;
+  }
+
+  /* Une ligne sur deux en gris */
+  ol li {
+    background-color: #f5f5f7;
+}
+
+  ol a.ligne li {
+    background-color: white;
+}
+
+  /* Le numéro */
+  .num {
+    width: 25px;
+    color: #86868b;
+  }
+
+  /* La durée, poussée à droite */
+  .time {
+    margin-left: auto;
+    color: #86868b;
+  }
+
+  /* Les artistes invités, sous le titre */
+  .feat {
+    display: block;
+    font-size: 13px;
+    color: #86868b;
+  }
+
+  /* Les trois points */
+  .more {
+    color: #fa2d48;
+  }
+
+  /* La ligne survolée par la souris */
+  li:hover {
+    background-color: #e5e5ea;
+  }
+
+  /* Le triangle à la place du numéro au survol */
+  li:hover .num {
+    font-size: 0;
+  }
+  li:hover .num::after {
+    content: "▶";
+    font-size: 12px;
+    color: #fa2d48;
+  }
+
+  /* Le texte du bas */
+  footer {
+    color: #86868b;
+    font-size: 13px;
+    border-top: 1px solid #e5e5ea;
+    padding: 15px;
+  }
+
+
+
+  .test2 {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 9px solid rgba(255, 250, 249, .85);
+    box-shadow: 0 18px 45px rgba(42, 39, 40, .2);
+    animation: rotation 15s linear infinite;
+    display: block;
+    margin: 0 auto;
+  }
+
+
+  @keyframes rotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+.content-section-a .container {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.content-section-a .col-lg-8 {
+  float: none;
+  width: 100%;
+}
+
+.section-heading,
+.content-section-a h2 {
+  text-align: center;
+}
+
+.test2 {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+#secret{
+	color: white;
+  font-size: 20px;
+}
+
+#Accueil {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #fa2d48;
+  color: white;
+  border-radius: 30px;
+  padding: 12px 35px;
+  font-size: 16px;
+  margin: 0;
+}
